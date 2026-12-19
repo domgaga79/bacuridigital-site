@@ -1,5 +1,8 @@
 # Bacuri Digital — Site institucional
 
+[![PHP - sintaxe](https://github.com/domgaga79/bacuridigital-site/actions/workflows/php-lint.yml/badge.svg)](https://github.com/domgaga79/bacuridigital-site/actions/workflows/php-lint.yml)
+
+
 Site institucional e portfólio de soluções tecnológicas desenvolvidas por Iuri Abreu Garcia.
 
 **Site oficial:** https://bacuridigital.com
@@ -24,3 +27,7 @@ Importação inicial do código institucional. Recursos visuais adicionais, cred
 ## Portfólio
 
 [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
+
+## Validação automatizada
+
+O workflow [PHP lint](.github/workflows/php-lint.yml) verifica a sintaxe dos arquivos PHP versionados com PHP 8.4. Não executa o sistema, não acessa bancos e não faz deploy. A validação funcional e a compatibilidade com o ambiente de hospedagem são etapas separadas.
