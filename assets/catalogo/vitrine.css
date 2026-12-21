@@ -1,0 +1,71 @@
+*{box-sizing:border-box}
+:root{--ink:#082d26;--lime:#c4f878;--green:#087354}
+body{margin:0;background:#f6f8f4;color:var(--ink);font:16px/1.52 system-ui,sans-serif}
+.wrap{width:min(1180px,90%);margin:auto}
+.row,.actions,nav,.brand{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.row{justify-content:space-between}
+a,button{color:inherit;text-decoration:none;font-weight:600;cursor:pointer}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+button,input{font:inherit;background:none;border:none;padding:0}
+header,footer{background:white;padding:19px 0;font-size:15px}
+.brand{font-size:23px;letter-spacing:-1px;font-weight:800;gap:5px}
+.brand img{max-width:60px;max-height:38px}
+.brand span{color:var(--green)}
+.btn{background:var(--lime);color:var(--ink);display:inline-block;border-radius:10px;padding:14px 21px}
+header .btn{background:var(--ink);color:white;padding:11px 18px}
+.hero,.other{background:radial-gradient(ellipse at 82% 62%,#165e48,transparent 57%),#062e26;color:white}
+.split{display:grid;grid-template-columns: .96fr 1.04fr;gap:4%;align-items:center;padding:77px 0}
+.eyebrow,small{text-transform:uppercase;font-size:12px;letter-spacing:1.6px;color:var(--green);font-weight:750}
+.hero .eyebrow,em{color:var(--lime);font-style:normal}
+h1,h2,h3{margin:8px 0;line-height:1.09;letter-spacing:-.045em;font-size:clamp(31px,3.2vw,46px)}
+.hero h1{font-size:clamp(40px,4.65vw,65px);margin:20px 0}
+.hero p,.other p{color:#d1e2db;max-width:470px;font-size:18px;margin:0 0 30px}
+.show{min-width:0}
+#zoom{display:block;width:100%;border-radius:15px;background:#fff;overflow:hidden;box-shadow:0 20px 50px #001b1644}
+#zoom img{display:block;width:100%;aspect-ratio:2;object-fit:cover;object-position:top}
+.show .row{margin-top:16px;font-size:14px;gap:5px}
+.show .row button{border-radius:50%;width:38px;height:38px;border:1px solid #ffffff77;color:white;font-size:20px}
+.show .row button:hover{background:#ffffff33}
+#sistemas{padding:58px 0 72px}
+.heading{align-items:end}
+input{padding:14px 18px;width:min(340px,100%);background:white;border:1px solid #c9d6d1;border-radius:12px}
+#filters{gap:8px;margin:24px 0 14px}
+#filters button,dialog button{padding:9px 17px;border:1px solid #cad7d0;border-radius:25px;font-size:14px;font-weight:600}
+#filters button[aria-pressed=true],#filters button:hover{background:var(--ink);color:white}
+#count{color:#50645b;font-size:14px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+article:not([hidden]){display:flex;flex-direction:column}
+article{border-radius:18px;background:white;border:1px solid #dfe7e1;overflow:hidden;padding:24px;box-shadow:0 6px 18px #17322106}
+.photo{margin:-24px -24px 22px;background:#d7eee3;padding:20px 20px 0;overflow:hidden}
+article:nth-child(3n+2) .photo{background:#f5e8cd}
+article:nth-child(3n) .photo{background:#dce7f5}
+.photo img{display:block;width:100%;aspect-ratio:2;object-fit:cover;object-position:top;border-radius:9px 9px 0 0;box-shadow:0 0 16px #172f2430}
+.photo:hover img{transform:translateY(-3px)}
+h3{font-size:24px;letter-spacing:-.035em}
+article p{margin:4px 0 25px;color:#465d56}
+article .row{margin-top:auto;color:var(--green);border-top:1px solid #edf0ed;padding-top:16px;font-size:14px;gap:8px}
+.other{padding:54px 0}
+footer{padding:32px 0}
+dialog{max-width:96vw;border:0;border-radius:12px;padding:10px}
+dialog::backdrop{background:#001d19db}
+dialog img{max-width:90vw;max-height:78vh;display:block;margin:auto}
+dialog form{text-align:right;margin-bottom:10px}
+@media(max-width:960px){
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.split{grid-template-columns:1fr;gap:32px;padding:44px 0}
+.show{width:min(100%,630px)}
+nav{order:3;width:100%;justify-content:space-between;gap:5px}
+}
+@media(max-width:650px){
+.grid{grid-template-columns:1fr}
+header .row{gap:14px 2px}
+.brand{font-size:19px}.brand img{max-width:34px}
+header .btn{font-size:13px;padding:9px}
+nav,.show .row,.actions{font-size:13px}
+#caption{max-width:67%}
+.hero h1{font-size:10.4vw}
+.hero p{font-size:16px}
+.eyebrow{font-size:10px}
+#sistemas{padding:36px 0}
+#filters button{padding:7px 11px;font-size:13px}
+}

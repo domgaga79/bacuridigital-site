@@ -1,279 +1,123 @@
-
-<!DOCTYPE html>
+<?php
+$catalogo = $catalogo ?? false;
+$titulo = $catalogo ? 'Catálogo de sistemas' : 'Sistemas, sites e automação';
+?>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistemas, sites e soluções digitais | Bacuri Digital</title>
-    <meta name="description" content="Conheça a Bacuri Digital: sistemas web, sites, landing pages e soluções próprias para restaurantes, oficinas, condomínios, salões, lava jatos, academias, distribuidoras, veterinárias, assistência técnica, lavagem a seco, depósitos, turismo e energia solar.">
-    <meta name="theme-color" content="#061a12">
-
-    <meta property="og:locale" content="pt_BR">
-    <meta property="og:site_name" content="Bacuri Digital">
-    <meta property="og:title" content="Sistemas, sites e soluções digitais | Bacuri Digital">
-    <meta property="og:description" content="Conheça a Bacuri Digital: sistemas web, sites, landing pages e soluções próprias para restaurantes, oficinas, condomínios, salões, lava jatos, academias, distribuidoras, veterinárias, assistência técnica, lavagem a seco, depósitos, turismo e energia solar.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://bacuridigital.com/index.php">
-    <meta property="og:image" content="https://bacuridigital.com/assets/img/bacuri-og.png">
-    <meta property="og:image:secure_url" content="https://bacuridigital.com/assets/img/bacuri-og.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Sistemas, sites e soluções digitais | Bacuri Digital">
-    <meta name="twitter:description" content="Conheça a Bacuri Digital: sistemas web, sites, landing pages e soluções próprias para restaurantes, oficinas, condomínios, salões, lava jatos, academias, distribuidoras, veterinárias, assistência técnica, lavagem a seco, depósitos, turismo e energia solar.">
-    <meta name="twitter:image" content="https://bacuridigital.com/assets/img/bacuri-og.png">
-
-    <link rel="icon" href="assets/img/bacuri-icon.png" type="image/png">
-    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-    <link rel="stylesheet" href="assets/css/site.css?v=20260526c">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title><?= $titulo ?> | Bacuri Digital</title>
+<meta name="description" content="Explore sistemas para restaurantes, comércio, serviços, imobiliárias e agronegócio. Veja as telas e peça uma demonstração à Bacuri Digital.">
+<meta name="theme-color" content="#062e26">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bacuri Digital">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="<?= $titulo ?> | Bacuri Digital">
+<meta property="og:image" content="https://bacuridigital.com/assets/img/bacuri-og.png">
+<link rel="icon" href="assets/img/bacuri-icon.png">
+<link rel="stylesheet" href="assets/catalogo/vitrine.css">
+<script defer src="assets/catalogo/vitrine.js"></script>
 </head>
 <body>
-<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-<header class="site-header">
-    <div class="container header-inner">
-        <a class="brand" href="index.php#inicio" aria-label="Bacuri Digital">
-            <span class="brand-img-wrap">
-                <img src="assets/img/bacuri-logo.png" alt="Bacuri Digital" onerror="this.style.display='none';this.closest('.brand').classList.add('brand-text-only');">
-            </span>
-            <span class="brand-fallback">
-                <strong>Bacuri Digital</strong>
-                <small>Sistemas, sites e soluções digitais</small>
-            </span>
-        </a>
-
-        <nav class="desktop-nav" aria-label="Navegação principal">
-            <a class="active" href="index.php">Início</a>
-            <a class="" href="servicos.php">Serviços</a>
-            <a class="" href="projetos.php">Sistemas</a>
-            <a class="" href="sobre.php">Sobre</a>
-            <a class="" href="contato.php">Contato</a>
-        </nav>
-
-        <div class="header-actions">
-            <a class="btn btn-primary btn-sm btn-shine bacuri-glow" href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20conhecer%20as%20solu%C3%A7%C3%B5es%20da%20Bacuri%20Digital." target="_blank" rel="noopener noreferrer">Fale no WhatsApp</a>
-            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-toggle>☰</button>
-        </div>
-    </div>
-
-    <div class="mobile-panel" data-mobile-panel>
-        <div class="container mobile-card">
-            <a class="active" href="index.php">Início</a>
-            <a class="" href="servicos.php">Serviços</a>
-            <a class="" href="projetos.php">Sistemas</a>
-            <a class="" href="sobre.php">Sobre</a>
-            <a class="" href="contato.php">Contato</a>
-            <a class="mobile-cta" href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20conhecer%20as%20solu%C3%A7%C3%B5es%20da%20Bacuri%20Digital." target="_blank" rel="noopener noreferrer">💬 Fale no WhatsApp</a>
-        </div>
-    </div>
-</header>
+<header id="inicio"><div class="wrap row">
+<a class="brand" href="index.php"><img src="assets/img/bacuri-logo.png" alt="" onerror="this.hidden=true">Bacuri <span>Digital</span></a>
+<nav><a href="index.php">Início</a><a href="projetos.php">Sistemas</a><a href="servicos.php">Serviços</a><a href="sobre.php">Sobre</a><a href="contato.php">Contato</a></nav>
+<a class="btn" href="https://wa.me/5571993143374?text=Ol%C3%A1%21%20Quero%20conhecer%20os%20sistemas%20Bacuri.">WhatsApp →</a>
+</div></header>
 <main id="conteudo">
-
-    <section class="hero" id="inicio">
-    <div class="container hero-grid">
-        <div class="hero-copy">
-            <span class="eyebrow">Tecnologia sob medida • Produtos próprios • Mobile-first</span>
-            <h1>Sistemas e soluções digitais para negócios reais, do atendimento ao caixa.</h1>
-            <p>
-                A Bacuri Digital desenvolve sistemas web, sites, landing pages, cardápios digitais e produtos por nicho,
-                com interface profissional, experiência mobile-first e foco em processos reais de cada operação.
-            </p>
-            <div class="hero-actions">
-                <a class="btn btn-primary btn-shine" href="projetos.php">Ver soluções digitais</a>
-                <a class="btn btn-secondary" href="servicos.php">Conhecer serviços</a>
-                <a class="btn btn-whatsapp" href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20desenvolver%20um%20sistema%20ou%20site." target="_blank" rel="noopener noreferrer">Fale no WhatsApp</a>
-            </div>
-            <div class="hero-pills" aria-label="Destaques da Bacuri Digital">
-                <span>⚡ Desenvolvimento ágil</span>
-                <span>📱 Layout responsivo</span>
-                <span>🧾 PDFs e aprovações</span>
-                <span>📊 Painéis, relatórios e gestão</span>
-            </div>
-        </div>
-        <div class="hero-panel" aria-label="Resumo dos sistemas Bacuri">
-            <div class="panel-glow"></div>
-            <div class="panel-head">
-                <span>Ecossistema Bacuri</span>
-                <strong>Produtos digitais integrados</strong>
-            </div>
-            <div class="orbit-list">
-                <div><b>Comandaria</b><span>Pedidos, cozinha e caixa</span></div>
-                <div><b>Mesaria</b><span>Pedidos por QR Code na mesa</span></div>
-                <div><b>Orçamentaria</b><span>PDF, aprovação e estatísticas</span></div>
-                <div><b>Condominaria</b><span>Moradores, reservas e auditoria</span></div>
-                <div><b>Salonaria</b><span>Agenda, equipe e caixa</span></div>
-                <div><b>Celularia</b><span>Vendas, consertos e OS</span></div>
-                <div><b>Dry Cleaning</b><span>Lavagem a seco e OS em PDF</span></div>
-                <div><b>Oficina & PDV</b><span>Autopeças, serviços e caixa</span></div>
-                <div><b>Depósito</b><span>Estoque, vendas e movimentações</span></div>
-            </div>
-        </div>
-    </div>
+<?php if (!$catalogo): ?>
+<section class="hero"><div class="wrap split">
+<div><div class="eyebrow">Bacuri Digital &nbsp; / &nbsp; Software para empresas</div>
+<h1>Seu negócio,<br><em>mais organizado.</em></h1>
+<p>Do pedido na mesa à instalação de uma rede de proteção, encontre um sistema para acompanhar cada etapa do trabalho.</p>
+<div class="actions"><a class="btn" href="#sistemas">Explorar sistemas ↓</a><a href="servicos.php">Projetos sob medida →</a></div></div>
+<div class="show"><button id="zoom" aria-label="Ampliar tela em destaque"><img id="screen" src="assets/catalogo/2.webp" alt="Funil de vendas do Rede Express"></button>
+<div class="row"><span id="caption" aria-live="polite">Rede Express · Funil de vendas</span><div><button id="prev" aria-label="Tela anterior">←</button> <button id="next" aria-label="Próxima tela">→</button></div></div></div>
+</div></section>
+<?php endif ?>
+<section class="wrap" id="sistemas">
+<div class="row heading"><div><div class="eyebrow">Catálogo de soluções</div>
+<<?= $catalogo ? 'h1' : 'h2' ?>>Sistemas por segmento</<?= $catalogo ? 'h1' : 'h2' ?>></div>
+<input type="search" placeholder="Buscar por nome ou atividade" aria-label="Buscar sistemas"></div>
+<div id="filters" class="actions"></div><div role="status" id="count"></div>
+<div class="grid">
+<article data-cat="Serviços"><button class="photo" aria-label="Ampliar tela de Rede Express"><img loading="lazy" src="assets/catalogo/2.webp" alt="Tela demonstrativa de Rede Express"></button>
+ <small>Serviços</small><h3>Rede Express</h3><p>Acompanhe a venda de redes de proteção desde a primeira medição até a instalação e a garantia.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Rede%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Alimentação"><button class="photo" aria-label="Ampliar tela de Comandaria Express"><img loading="lazy" src="assets/catalogo/4.png" alt="Tela demonstrativa de Comandaria Express"></button>
+ <small>Alimentação</small><h3>Comandaria Express</h3><p>Registre pedidos por mesa, envie para a cozinha e feche a comanda no caixa.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Comandaria%20Express.">Pedir demonstração →</a><a href="https://comandaria.bacuridigital.com/landing-page.php">Ver site →</a></div></article>
+<article data-cat="Imóveis"><button class="photo" aria-label="Ampliar tela de ASC Imobiliária"><img loading="lazy" src="assets/catalogo/15.jpg" alt="Tela demonstrativa de ASC Imobiliária"></button>
+ <small>Imóveis</small><h3>ASC Imobiliária</h3><p>Acompanhe as etapas da regularização fundiária e organize os documentos de cada imóvel.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20ASC%20Imobili%C3%A1ria.">Pedir demonstração →</a></div></article>
+<article data-cat="Comércio"><button class="photo" aria-label="Ampliar tela de PDV Offline"><img loading="lazy" src="assets/catalogo/5.png" alt="Tela demonstrativa de PDV Offline"></button>
+ <small>Comércio</small><h3>PDV Offline</h3><p>Registre vendas no balcão e opere o caixa mesmo sem conexão com a internet.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20PDV%20Offline.">Pedir demonstração →</a></div></article>
+<article data-cat="Imóveis"><button class="photo" aria-label="Ampliar tela de Condominária Express"><img loading="lazy" src="assets/catalogo/3.jpg" alt="Tela demonstrativa de Condominária Express"></button>
+ <small>Imóveis</small><h3>Condominária Express</h3><p>Centralize comunicados, reservas de áreas comuns, ocorrências e contas do condomínio.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Condomin%C3%A1ria%20Express.">Pedir demonstração →</a><a href="https://condominaria.bacuridigital.com/">Ver site →</a></div></article>
+<article data-cat="Serviços"><button class="photo" aria-label="Ampliar tela de Orçamentaria Express"><img loading="lazy" src="assets/catalogo/0.png" alt="Tela demonstrativa de Orçamentaria Express"></button>
+ <small>Serviços</small><h3>Orçamentaria Express</h3><p>Monte orçamentos de oficina em PDF e envie um link para o cliente aprovar os serviços.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Or%C3%A7amentaria%20Express.">Pedir demonstração →</a><a href="https://www.mecanica.bacuridigital.com/landing-page.php">Ver site →</a></div></article>
+<article data-cat="Imóveis"><button class="photo" aria-label="Ampliar tela de SAC Gestão Imobiliária"><img loading="lazy" src="assets/catalogo/16.jpg" alt="Tela demonstrativa de SAC Gestão Imobiliária"></button>
+ <small>Imóveis</small><h3>SAC Gestão Imobiliária</h3><p>Organize o catálogo de imóveis e os processos de regularização de diferentes imobiliárias.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20SAC%20Gest%C3%A3o%20Imobili%C3%A1ria.">Pedir demonstração →</a></div></article>
+<article data-cat="Serviços"><button class="photo" aria-label="Ampliar tela de Turismo Express"><img loading="lazy" src="assets/catalogo/13.jpg" alt="Tela demonstrativa de Turismo Express"></button>
+ <small>Serviços</small><h3>Turismo Express</h3><p>Apresente roteiros e pacotes turísticos e acompanhe as reservas dos viajantes.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Turismo%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Serviços"><button class="photo" aria-label="Ampliar tela de Coletaria Express"><img loading="lazy" src="assets/catalogo/14.jpg" alt="Tela demonstrativa de Coletaria Express"></button>
+ <small>Serviços</small><h3>Coletaria Express</h3><p>Planeje rotas de coleta seletiva e registre o peso e o destino de cada material reciclável.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Coletaria%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Saúde e beleza"><button class="photo" aria-label="Ampliar tela de Academia Express"><img loading="lazy" src="assets/catalogo/6.jpg" alt="Tela demonstrativa de Academia Express"></button>
+ <small>Saúde e beleza</small><h3>Academia Express</h3><p>Confira a presença dos alunos, acompanhe treinos e veja quais mensalidades estão vencendo.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Academia%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Saúde e beleza"><button class="photo" aria-label="Ampliar tela de Salonaria Express"><img loading="lazy" src="assets/catalogo/7.jpg" alt="Tela demonstrativa de Salonaria Express"></button>
+ <small>Saúde e beleza</small><h3>Salonaria Express</h3><p>Organize a agenda do salão ou da barbearia por profissional e feche o caixa do dia.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Salonaria%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Saúde e beleza"><button class="photo" aria-label="Ampliar tela de Veterinária Express"><img loading="lazy" src="assets/catalogo/11.jpg" alt="Tela demonstrativa de Veterinária Express"></button>
+ <small>Saúde e beleza</small><h3>Veterinária Express</h3><p>Consulte o prontuário de cada pet, as vacinas aplicadas e os próximos atendimentos.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Veterin%C3%A1ria%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Comércio"><button class="photo" aria-label="Ampliar tela de Distribuidora Express"><img loading="lazy" src="assets/catalogo/10.jpg" alt="Tela demonstrativa de Distribuidora Express"></button>
+ <small>Comércio</small><h3>Distribuidora Express</h3><p>Separe pedidos de bebidas, acompanhe entregas e confira o estoque da distribuidora.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Distribuidora%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Comércio"><button class="photo" aria-label="Ampliar tela de Celularia Express"><img loading="lazy" src="assets/catalogo/12.jpg" alt="Tela demonstrativa de Celularia Express"></button>
+ <small>Comércio</small><h3>Celularia Express</h3><p>Abra ordens de serviço por aparelho e acompanhe os reparos e as vendas da assistência técnica.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Celularia%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Serviços"><button class="photo" aria-label="Ampliar tela de LavaJato Express"><img loading="lazy" src="assets/catalogo/8.jpg" alt="Tela demonstrativa de LavaJato Express"></button>
+ <small>Serviços</small><h3>LavaJato Express</h3><p>Veja quais veículos aguardam lavagem, os serviços de cada carro e os valores a receber.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20LavaJato%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Serviços"><button class="photo" aria-label="Ampliar tela de Dry Cleaning Express"><img loading="lazy" src="assets/catalogo/9.jpg" alt="Tela demonstrativa de Dry Cleaning Express"></button>
+ <small>Serviços</small><h3>Dry Cleaning Express</h3><p>Registre as peças da lavanderia, acompanhe a produção e emita a ordem de serviço em PDF.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Dry%20Cleaning%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Agro">
+ <small>Agro</small><h3>AgroSonar</h3><p>Encontre ofertas agrícolas por cidade ou distância e compare as opções de entrega e retirada.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20AgroSonar.">Pedir demonstração →</a><a href="https://agrosonar.site/">Ver site →</a></div></article>
+<article data-cat="Serviços">
+ <small>Serviços</small><h3>Bacuri Agenda</h3><p>Organize os clientes e os serviços agendados para cada dia.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Bacuri%20Agenda.">Pedir demonstração →</a></div></article>
+<article data-cat="Alimentação">
+ <small>Alimentação</small><h3>Mesaria Express</h3><p>Deixe o cliente consultar o cardápio e fazer o pedido pelo QR Code da mesa.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Mesaria%20Express.">Pedir demonstração →</a><a href="https://comandaria.bacuridigital.com/landing-page.php">Ver site →</a></div></article>
+<article data-cat="Alimentação">
+ <small>Alimentação</small><h3>Rango • Cardápio Digital</h3><p>Apresente o cardápio online da sua lanchonete ou restaurante e gerencie os pedidos recebidos.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Rango%20%E2%80%A2%20Card%C3%A1pio%20Digital.">Pedir demonstração →</a></div></article>
+<article data-cat="Comércio">
+ <small>Comércio</small><h3>Oficina &amp; PDV Express</h3><p>Controle a venda de autopeças no balcão e os serviços da oficina no mesmo caixa.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Oficina%20%26%20PDV%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Comércio">
+ <small>Comércio</small><h3>Depósito Express</h3><p>Confira entradas, saídas e compras de mercadorias no depósito ou na loja de rações.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Dep%C3%B3sito%20Express.">Pedir demonstração →</a></div></article>
+<article data-cat="Serviços">
+ <small>Serviços</small><h3>Solar Express</h3><p>Projeto sob medida para registrar oportunidades, propostas e documentos de instalações solares.</p>
+ <div class="row"><a href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20de%20Solar%20Express.">Pedir demonstração →</a></div></article>
+</div>
 </section>
-
-<section class="stats-section">
-    <div class="container stats-grid">
-        <div class="stat-card"><strong>15+</strong><span>Soluções para diferentes segmentos</span></div>
-        <div class="stat-card"><strong>Mobile-first</strong><span>Interfaces pensadas para celular</span></div>
-        <div class="stat-card"><strong>PHP + JS</strong><span>Tecnologia estável e fácil de manter</span></div>
-        <div class="stat-card"><strong>Gestão</strong><span>Painéis, relatórios e automações</span></div>
-    </div>
-</section>
-
-<section class="section" id="sistemas">
-    <div class="container">
-        <div class="section-head">
-            <span class="eyebrow">Soluções próprias</span>
-            <h2>Sistemas Bacuri para negócios reais</h2>
-            <p>Soluções digitais para alimentação, serviços, condomínios, oficinas, salões, lavanderias, distribuidoras, depósitos, turismo, energia solar e operações sob medida.</p>
-        </div>
-        <div class="systems-grid featured-grid">
-
-                <article class="system-card featured">
-                    <div class="system-top"><span class="system-icon">🍽️</span><span class="tag">Restaurantes</span></div>
-                    <h3>Comandaria Express</h3>
-                    <p>Gestão para bares, restaurantes e lanchonetes com pedidos, mesas, comandas, cozinha, caixa, pagamentos, impressão e relatórios.</p>
-                    <ul class="feature-list"><li>Pedidos</li><li>Cozinha</li><li>Caixa</li><li>Mesas</li><li>Relatórios</li></ul>
-                    <a class="card-link" href="https://comandaria.bacuridigital.com/landing-page.php" target="_blank" rel="noopener noreferrer">Conhecer Comandaria →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">📱</span><span class="tag">QR Code</span></div>
-                    <h3>Mesaria Express</h3>
-                    <p>Pedidos pelo próprio cliente via QR Code, com cardápio digital, adicionais, observações, envio para cozinha e integração com o caixa.</p>
-                    <ul class="feature-list"><li>QR Code</li><li>Cardápio</li><li>Pedido do cliente</li><li>Integração</li></ul>
-                    <a class="card-link" href="https://comandaria.bacuridigital.com/landing-page.php" target="_blank" rel="noopener noreferrer">Ver solução →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">📋</span><span class="tag">Orçamentos</span></div>
-                    <h3>Orçamentaria Express</h3>
-                    <p>Orçamentos rápidos com PDF profissional, link público, aprovação eletrônica, estatísticas, taxa de conversão e cadastro inteligente de produtos.</p>
-                    <ul class="feature-list"><li>PDF</li><li>Aprovação</li><li>Clientes</li><li>Estatísticas</li></ul>
-                    <a class="card-link" href="https://www.mecanica.bacuridigital.com/landing-page.php" target="_blank" rel="noopener noreferrer">Ver landing page →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">🏢</span><span class="tag">Condomínios</span></div>
-                    <h3>Condominaria Express</h3>
-                    <p>Administração condominial com moradores, comunicados, ocorrências, reservas, financeiro, documentos, auditoria e permissões por perfil.</p>
-                    <ul class="feature-list"><li>Moradores</li><li>Ocorrências</li><li>Reservas</li><li>Auditoria</li></ul>
-                    <a class="card-link" href="https://condominaria.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Acessar apresentação →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">✂️</span><span class="tag">Salões</span></div>
-                    <h3>Salonaria Express</h3>
-                    <p>Controle para salão e barbearia com agenda, profissionais, serviços, produtos, clientes, notificações e abertura/fechamento de caixa.</p>
-                    <ul class="feature-list"><li>Agenda</li><li>Equipe</li><li>Caixa</li><li>Serviços</li></ul>
-                    <a class="card-link" href="contato.php">Solicitar demonstração →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">🚗</span><span class="tag">Lava jato</span></div>
-                    <h3>LavaJato Express</h3>
-                    <p>Sistema para lava jato com cadastro de clientes, veículos, serviços, ordens, acompanhamento da operação e controle de caixa.</p>
-                    <ul class="feature-list"><li>Serviços</li><li>Veículos</li><li>Clientes</li><li>Caixa</li></ul>
-                    <a class="card-link" href="contato.php">Quero conhecer →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">🏋️</span><span class="tag">Academias</span></div>
-                    <h3>Academia Express</h3>
-                    <p>Base para academias com alunos, planos, treinos, pagamentos, vencimentos, presença e acompanhamento administrativo.</p>
-                    <ul class="feature-list"><li>Alunos</li><li>Planos</li><li>Treinos</li><li>Pagamentos</li></ul>
-                    <a class="card-link" href="contato.php">Desenvolver projeto →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">🥤</span><span class="tag">Distribuidoras</span></div>
-                    <h3>Distribuidora Express</h3>
-                    <p>Controle para distribuidoras de bebidas com produtos, estoque, pedidos, entregas, caixa, clientes e relatórios operacionais.</p>
-                    <ul class="feature-list"><li>Estoque</li><li>Pedidos</li><li>Entregas</li><li>Relatórios</li></ul>
-                    <a class="card-link" href="contato.php">Planejar solução →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">🐾</span><span class="tag">Veterinárias</span></div>
-                    <h3>Veterinária Express</h3>
-                    <p>Sistema para clínicas veterinárias com tutores, pets, agenda, prontuário, vacinas, serviços, estoque, financeiro e histórico de atendimento.</p>
-                    <ul class="feature-list"><li>Pets</li><li>Tutores</li><li>Agenda</li><li>Prontuário</li><li>Vacinas</li></ul>
-                    <a class="card-link" href="contato.php">Solicitar sistema →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">📲</span><span class="tag">Assistência técnica</span></div>
-                    <h3>Celularia Express</h3>
-                    <p>Sistema para venda e conserto de celulares com PDV, ordens de serviço, clientes, aparelhos, status do reparo, produtos e caixa.</p>
-                    <ul class="feature-list"><li>PDV</li><li>OS</li><li>Consertos</li><li>Estoque</li><li>Caixa</li></ul>
-                    <a class="card-link" href="contato.php">Ver estrutura →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">🧺</span><span class="tag">Lavagem a seco</span></div>
-                    <h3>Dry Cleaning</h3>
-                    <p>Sistema para lavanderias e lavagem a seco com clientes, serviços, peças, ordens de serviço, status, valores e emissão de OS em PDF.</p>
-                    <ul class="feature-list"><li>OS em PDF</li><li>Clientes</li><li>Serviços</li><li>Status</li><li>Caixa</li></ul>
-                    <a class="card-link" href="contato.php">Conhecer fluxo →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">🛠️</span><span class="tag">Oficinas e autopeças</span></div>
-                    <h3>Oficina &amp; PDV Express</h3>
-                    <p>Base para oficina, autopeças e balcão com PDV, clientes, produtos, serviços, ordens, contas a prazo, caixa e relatórios.</p>
-                    <ul class="feature-list"><li>PDV</li><li>Autopeças</li><li>OS</li><li>Caixa</li><li>Relatórios</li></ul>
-                    <a class="card-link" href="contato.php">Planejar implantação →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">📦</span><span class="tag">Depósito e armazém</span></div>
-                    <h3>Depósito Express</h3>
-                    <p>Controle para depósito, armazém e rações com estoque, compras, vendas, fornecedores, movimentações, caixa e acompanhamento operacional.</p>
-                    <ul class="feature-list"><li>Estoque</li><li>Compras</li><li>Vendas</li><li>Fornecedores</li><li>Movimentações</li></ul>
-                    <a class="card-link" href="contato.php">Solicitar análise →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">☀️</span><span class="tag">Energia solar</span></div>
-                    <h3>Solar Express</h3>
-                    <p>Proposta técnica para empresas de energia solar com cadastro de clientes, oportunidades, projetos, documentos, acompanhamento e indicadores.</p>
-                    <ul class="feature-list"><li>Leads</li><li>Projetos</li><li>Documentos</li><li>Indicadores</li></ul>
-                    <a class="card-link" href="contato.php">Montar proposta →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">🧭</span><span class="tag">Turismo</span></div>
-                    <h3>Turismo Digital</h3>
-                    <p>Landing pages e sistemas de divulgação para turismo com fotos, roteiros, destinos, pacotes, formulário de interesse e WhatsApp.</p>
-                    <ul class="feature-list"><li>Pacotes</li><li>Fotos</li><li>Trajetos</li><li>Conversão</li></ul>
-                    <a class="card-link" href="contato.php">Criar landing page →</a>
-                </article>
-                <article class="system-card">
-                    <div class="system-top"><span class="system-icon">🍔</span><span class="tag">Cardápio digital</span></div>
-                    <h3>Cardápio Digital Bacuri</h3>
-                    <p>Cardápio online personalizado para restaurantes, lanchonetes e delivery, com apresentação profissional, WhatsApp e opção de evolução para pedidos.</p>
-                    <ul class="feature-list"><li>Cardápio</li><li>WhatsApp</li><li>Delivery</li><li>Link próprio</li></ul>
-                    <a class="card-link" href="contato.php">Solicitar cardápio →</a>
-                </article>
-        </div>
-    </div>
-</section>
-
-<section class="section section-soft" id="servicos-resumo">
-    <div class="container">
-        <div class="section-head center">
-            <span class="eyebrow">O que fazemos</span>
-            <h2>Da presença digital ao sistema completo de gestão.</h2>
-            <p>Projetos com design profissional, código organizado, fluxo responsivo e foco em resolver a rotina real do negócio.</p>
-        </div>
-        <div class="service-grid">
-            <article class="service-card"><div class="icon-box">🌐</div><h3>Sites e landing pages</h3><p>Páginas modernas para divulgação, vendas, autoridade digital e contato direto pelo WhatsApp.</p></article>
-            <article class="service-card"><div class="icon-box">⚙️</div><h3>Sistemas web sob medida</h3><p>Painéis, cadastros, permissões, relatórios, caixas, pedidos, PDFs e fluxos operacionais.</p></article>
-            <article class="service-card"><div class="icon-box">🤖</div><h3>Automação e IA</h3><p>Organização de processos, redução de retrabalho e apoio inteligente para atendimento e gestão.</p></article>
-        </div>
-    </div>
-</section>
-
-<section class="cta">
-    <div class="container cta-panel">
-        <div>
-            <h2>Tem uma ideia, uma demanda ou um processo que precisa virar sistema?</h2>
-            <p>A Bacuri Digital transforma necessidades reais em soluções funcionais, bem apresentadas e prontas para operar.</p>
-        </div>
-        <div class="cta-actions">
-            <a class="btn btn-primary btn-shine" href="contato.php">Solicitar orçamento</a>
-            <a class="btn btn-secondary" href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20desenvolver%20um%20sistema%20ou%20site." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
-        </div>
-    </div>
-</section>
-
+<section class="other" id="servicos-resumo"><div class="wrap"><h2>Precisa de algo específico?</h2>
+<p>Também criamos sites, páginas de vendas, integrações e automações para sua empresa.</p>
+<a class="btn" href="contato.php">Conversar sobre meu projeto →</a></div></section>
 </main>
-<footer class="footer">
-    <div class="container footer-grid">
+<footer><div class="wrap row"><strong>Bacuri Digital · Amargosa, BA</strong><a href="https://github.com/domgaga79/bacuri-sistemas">Portfólio no GitHub →</a><a href="tel:+5571993143374">(71) 99314-3374</a></div></footer>
+<dialog><form method="dialog"><button>Fechar ×</button></form><img alt=""></dialog>
+</body></html>
