@@ -52,7 +52,7 @@
         interesse ? 'Interesse: ' + interesse : '',
         mensagem ? 'Mensagem: ' + mensagem : ''
       ].filter(Boolean);
-      window.open('https://wa.me/557199713761?text=' + encodeURIComponent(partes.join('\n')), '_blank', 'noopener');
+      window.open('https://wa.me/5571993143374?text=' + encodeURIComponent(partes.join('\n')), '_blank', 'noopener');
     });
   }
 })();
