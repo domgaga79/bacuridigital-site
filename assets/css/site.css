@@ -111,3 +111,552 @@ main{position:relative;z-index:1}.section,.hero,.page-hero{position:relative}.he
 .bacuri-glow{position:relative;overflow:hidden;isolation:isolate;z-index:1;animation:bacuriBotaoDestaque 10.2s ease-in-out infinite}
 .bacuri-glow::before{content:"";position:absolute;top:-35%;left:0;width:42%;height:170%;z-index:2;pointer-events:none;opacity:0;transform:translateX(-180%) skewX(-22deg);background:linear-gradient(90deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.35) 28%,rgba(255,255,255,.96) 50%,rgba(255,255,255,.35) 72%,rgba(255,255,255,0) 100%);filter:blur(.2px);animation:bacuriBotaoFaixa 10.2s ease-in-out infinite}
 .bacuri-glow::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.38),transparent 64%),linear-gradient(135deg,rgba(55,229,144,.20),rgba(247,223,109,.20));animation:bacuriBotaoHalo 10.2s ease-in-out infinite}
+
+/* BD-CATALOGO-V5 */
+
+.systems-grid .system-card {
+    min-width: 0;
+    transition: box-shadow .2s ease,
+                transform .2s ease;
+}
+
+.systems-grid .system-card.bd-destaque {
+    position: relative;
+    grid-column: span 2;
+    border: 2px solid #148b77;
+    background: linear-gradient(
+        145deg, #103b49, #185e59
+    );
+    color: #fff;
+    padding: 32px;
+    box-shadow: 0 12px 32px rgba(15,59,73,.16);
+}
+
+.systems-grid .bd-destaque::before {
+    content: "SOLUÇÃO EM DESTAQUE";
+    display: block;
+    color: #b7ebdc;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+}
+
+.systems-grid .bd-destaque h3 {
+    font-size: clamp(26px, 3vw, 36px);
+    color: #fff !important;
+    line-height: 1.2;
+}
+
+.systems-grid .bd-destaque p {
+    color: #e0f2ee !important;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.systems-grid .bd-destaque .card-link {
+    color: #c0f7e7 !important;
+    font-weight: 600;
+}
+
+.systems-grid .bd-destaque .tag,
+.systems-grid .bd-destaque .feature-list li {
+    background: rgba(255,255,255,.12);
+    color: #fff;
+}
+
+.systems-grid .bd-destaque .card-link:hover {
+    color: #fff !important;
+    text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+
+    .systems-grid .system-card.bd-destaque {
+        grid-column: 1 / -1;
+        padding: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .systems-grid .system-card {
+        transition: none;
+    }
+}
+
+
+/* BD-DESTAQUE-V6 */
+
+.systems-grid .bd-destaque::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    margin: 0;
+    background: linear-gradient(
+        90deg, #65e6ad, #e4d96a
+    );
+}
+
+.systems-grid .bd-destaque .system-top::before {
+    content: "★ SOLUÇÃO EM DESTAQUE";
+    display: block;
+    width: 100%;
+    flex: 0 0 100%;
+    color: #c4f5df;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: .8px;
+    margin-bottom: 12px;
+}
+
+.systems-grid .bd-destaque .system-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* BD-CATALOGO-V7 */
+
+.systems-grid .system-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.systems-grid .system-card .bd-card-actions {
+    display: grid;
+    gap: 9px;
+    margin-top: auto;
+    padding-top: 24px;
+}
+
+.systems-grid .system-card .bd-card-actions .card-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+    padding: 10px 14px;
+    min-height: 44px;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    font-size: .88rem;
+    line-height: 1.4;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background .18s ease,
+                border-color .18s ease;
+}
+
+.systems-grid .system-card .bd-card-actions .bd-action-primary {
+    background: #a0e9bb;
+    color: #10291c !important;
+    border-color: #a0e9bb;
+}
+
+.systems-grid .system-card .bd-card-actions .bd-action-primary:hover {
+    background: #c3f5d5;
+    color: #10291c !important;
+}
+
+.systems-grid .system-card .bd-card-actions .bd-action-secondary {
+    background: rgba(255,255,255,.035);
+    border-color: rgba(160,233,187,.32);
+    color: #c7f5d9 !important;
+}
+
+.systems-grid .system-card .bd-card-actions .bd-action-secondary:hover {
+    background: rgba(160,233,187,.10);
+    border-color: #a0e9bb;
+}
+
+.systems-grid .system-card .bd-card-actions .bd-action-contact {
+    min-height: 40px;
+    color: #b5d7c4 !important;
+    background: transparent;
+    font-weight: 500;
+}
+
+.systems-grid .system-card .bd-card-actions .bd-action-contact:hover {
+    color: #fff !important;
+    text-decoration: underline;
+}
+
+.systems-grid .bd-card-actions .card-link:focus-visible {
+    outline: 2px solid #e4d96a;
+    outline-offset: 3px;
+}
+
+.systems-grid .bd-destaque .bd-card-actions {
+    max-width: 380px;
+    width: 100%;
+}
+
+@media (max-width: 420px) {
+    .systems-grid .bd-destaque .system-top {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .systems-grid .bd-card-actions .card-link {
+        transition: none;
+    }
+}
+
+
+/* BD-CATALOGO-V9 */
+
+.systems-grid .bd-system-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 132px;
+    max-width: 58%;
+    height: 76px;
+    padding: 8px;
+    background: #f5f8f6;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.systems-grid .bd-system-brand img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.systems-grid .bd-destaque .bd-system-brand {
+    width: 220px;
+    height: 92px;
+    padding: 12px;
+    max-width: 70%;
+}
+
+.systems-grid .bd-destaque .system-top {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.systems-grid .bd-featured-screen {
+    margin: 24px 0 0;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.20);
+    border-radius: 14px;
+    background: rgba(0,0,0,.12);
+}
+
+.systems-grid .bd-featured-screen img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.systems-grid .bd-featured-screen figcaption {
+    padding: 10px 14px;
+    font-size: .78rem;
+    color: #d6eee5;
+    text-align: center;
+}
+
+.systems-grid .bd-destaque .bd-card-actions {
+    max-width: none;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+}
+
+.systems-grid .bd-destaque .bd-action-contact {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 720px) {
+
+    .systems-grid .bd-destaque .bd-card-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .systems-grid .bd-destaque .bd-system-brand {
+        width: 170px;
+        height: 76px;
+    }
+
+    .systems-grid .bd-featured-screen {
+        margin-top: 18px;
+    }
+}
+
+
+/* BD-CATALOGO-V10 */
+
+.systems-grid .system-top {
+    min-height: 76px;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.systems-grid .bd-system-brand {
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+.systems-grid .system-top .tag {
+    font-size: .68rem;
+}
+
+@media (max-width: 420px) {
+
+    .systems-grid .system-top {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .systems-grid .system-card:not(.bd-destaque) .bd-system-brand {
+        width: 116px;
+        height: 68px;
+    }
+}
+
+
+/* BACURI CATALOGO V11 INICIO */
+
+.bd-condominaria {
+    min-width: 0;
+}
+
+.bd-condominaria .bd-system-brand {
+    width: min(220px, 65%);
+    height: 84px;
+    max-width: 100%;
+}
+
+.bd-condominaria .bd-system-brand img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.bd-condominaria-screen {
+    margin: 12px 0;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid rgba(127,127,127,.18);
+}
+
+.bd-condominaria-screen img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.bd-condominaria-screen figcaption {
+    padding: 7px 10px;
+    font-size: .75rem;
+    text-align: center;
+    opacity: .8;
+}
+
+.bd-condominaria-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0 16px;
+}
+
+@media (max-width: 600px) {
+    .bd-condominaria .bd-system-brand {
+        height: 72px;
+    }
+}
+
+/* BACURI CATALOGO V11 FIM */
+
+/* BACURI V14 INICIO */
+
+.bd-v14-features {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 12px 0 16px;
+}
+
+.bd-v14-features span {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 9px;
+    border: 1px solid rgba(127,127,127,.20);
+    background: rgba(127,127,127,.07);
+    border-radius: 7px;
+    font-size: .75rem;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.system-card p {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .bd-v14-features {
+        gap: 5px;
+        margin: 10px 0 14px;
+    }
+
+    .bd-v14-features span {
+        padding: 4px 7px;
+    }
+}
+
+/* BACURI V14 FIM */
+
+
+/* BD-CONDOMINARIA-V15 */
+.systems-grid .bd-condominaria .system-top {display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-bottom:12px;}
+.systems-grid .system-card.bd-condominaria .bd-system-brand {width:100%;max-width:none;height:104px;padding:10px;}
+.systems-grid .bd-condominaria h3 {margin-top:6px;}
+.systems-grid .bd-condominaria p {line-height:1.55;}
+.systems-grid .bd-condo-features {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;flex:1;gap:10px;list-style:none;padding:0;margin:18px 0 0;}
+.systems-grid .bd-condo-features li {display:flex;flex-direction:column;justify-content:center;gap:5px;padding:12px 10px;border:1px solid rgba(255,255,255,.12);border-radius:12px;background:rgba(255,255,255,.045);overflow-wrap:anywhere;}
+.systems-grid .bd-condo-features b {font-size:.88rem;color:#dff5eb;}
+.systems-grid .bd-condo-features span {font-size:.78rem;line-height:1.4;color:var(--soft);}
+.systems-grid .system-card.bd-condominaria .bd-card-actions {padding-top:16px;}
+@media(max-width:420px){.systems-grid .system-card.bd-condominaria .bd-system-brand {height:86px;}.systems-grid .bd-condo-features {gap:8px;}.systems-grid .bd-condo-features li {padding:10px 8px;}}
+
+/* BACURI V15 INICIO */
+
+.bd-v15-screen {
+    margin: 14px 0;
+    border: 1px solid rgba(127,127,127,.2);
+    border-radius: 12px;
+    overflow: hidden;
+    background: rgba(127,127,127,.05);
+}
+
+.bd-v15-screen a {
+    display: block;
+    text-decoration: none;
+}
+
+.bd-v15-screen img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 230px;
+    object-fit: contain;
+    transition: transform .2s ease;
+}
+
+.bd-v15-vertical img {
+    max-height: 280px;
+}
+
+.bd-v15-screen a:hover img {
+    transform: scale(1.025);
+}
+
+.bd-v15-screen figcaption {
+    padding: 8px;
+    text-align: center;
+    font-size: .73rem;
+    line-height: 1.4;
+    opacity: .8;
+}
+
+.bd-v15-repository {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(127,127,127,.15);
+}
+
+.bd-v15-repository a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: inherit;
+    font-size: .8rem;
+    text-decoration: none;
+    opacity: .8;
+}
+
+.bd-v15-repository a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+@media(max-width:600px) {
+    .bd-v15-screen img {
+        max-height: 210px;
+    }
+
+    .bd-v15-vertical img {
+        max-height: 260px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .bd-v15-screen img {
+        transition: none;
+    }
+
+    .bd-v15-screen a:hover img {
+        transform: none;
+    }
+}
+
+/* BACURI V15 FIM */
+
+/* BACURI V16 — acabamento do catálogo */
+.systems-grid {align-items:stretch;gap:20px}
+.systems-grid .system-card {padding:clamp(16px,2vw,24px);min-width:0}
+.systems-grid .system-card:not(.bd-destaque) .system-top {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;min-height:0;margin-bottom:4px;gap:8px}
+.systems-grid .system-card:not(.bd-destaque) .bd-system-brand {width:100%;max-width:180px;height:78px;padding:8px}
+.systems-grid .system-top .tag {max-width:100%;white-space:normal;text-align:center}
+.systems-grid .system-card h3 {margin:10px 0 0;line-height:1.22}
+.systems-grid .system-card p {margin:10px 0 0;line-height:1.55;overflow-wrap:break-word}
+.systems-grid .feature-list,.systems-grid .bd-v14-features {display:flex;flex-wrap:wrap;gap:6px;margin:12px 0;padding:0}
+.systems-grid .feature-list li,.systems-grid .bd-v14-features span {padding:5px 8px;border:1px solid rgba(255,255,255,.15);border-radius:7px;background:rgba(255,255,255,.065);font-size:.75rem;line-height:1.4;font-weight:500;color:#dff5eb}
+.systems-grid .system-card .bd-card-actions {padding-top:14px;gap:8px}
+.systems-grid .bd-condominaria-screen,.systems-grid .bd-featured-screen {margin:12px 0 0}
+.systems-grid figure a {display:block}
+.systems-grid .bd-condominaria-screen img {width:100%;height:auto;max-height:290px;object-fit:contain}
+.systems-grid .bd-featured-screen img {max-height:340px;object-fit:contain}
+.systems-grid .bd-v16-split {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:12px;align-items:start;margin-top:8px}
+.systems-grid .bd-v16-copy {min-width:0}
+.systems-grid .bd-v16-split figure {margin:0}
+.systems-grid .bd-v16-split img {width:100%;height:auto;max-height:300px;object-fit:contain}
+.systems-grid .bd-v15-repository {margin-top:10px;padding-top:10px}
+.systems-grid a:focus-visible,.menu-toggle:focus-visible {outline:3px solid #f4d35e;outline-offset:3px}
+@media(min-width:1061px){.systems-grid .bd-condominaria {grid-column:span 1}}
+@media(max-width:720px){.systems-grid {gap:14px}.systems-grid .system-card {padding:18px}.systems-grid .bd-destaque {grid-column:1/-1}.systems-grid .bd-v16-split {grid-template-columns:minmax(0,1fr) minmax(0,.8fr)}}
+@media(max-width:370px){.systems-grid .bd-v16-split {grid-template-columns:1fr}.systems-grid .bd-v16-split img {max-height:250px}}
+@media(prefers-reduced-motion:reduce){.systems-grid .system-card,.systems-grid img {transition:none!important;animation:none!important}.systems-grid .reveal {opacity:1!important;transform:none!important}}
+/* BD-MARCAS-V16 */
+.systems-grid .system-card:not(.bd-destaque) .bd-system-brand.bd-v16-icon {width:84px;height:84px;max-width:45%;padding:0;background:transparent;border-radius:17px;}
+.systems-grid .system-card:not(.bd-destaque) .bd-system-brand.bd-v16-sac {width:112px;height:112px;max-width:55%;padding:0;background:transparent;border-radius:22px;}
+.systems-grid .bd-v16-sac img,.systems-grid .bd-v16-icon img {border-radius:inherit;object-fit:contain;}
+@media(max-width:420px){.systems-grid .system-card:not(.bd-destaque) .bd-system-brand.bd-v16-icon {width:76px;height:76px;}.systems-grid .system-card:not(.bd-destaque) .bd-system-brand.bd-v16-sac {width:100px;height:100px;}}
+
+/* BD V17 */
+.systems-grid .bd-v17-screen{margin:12px 0 0;min-width:0}.systems-grid .bd-v17-screen img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:12px;background:rgba(0,0,0,.15)}.systems-grid .bd-v17-screen figcaption{font-size:.75rem;opacity:.8;margin-top:6px}
+/* BD-V172 MARCAS */
+.systems-grid .system-card:not(.bd-destaque) .bd-system-brand.bd-v172-dry {width:132px;height:132px;max-width:65%;padding:3px;border-radius:20px;}
+.systems-grid .system-card:not(.bd-destaque) .bd-system-brand.bd-v172-dist {width:96px;height:96px;max-width:55%;padding:0;background:transparent;border-radius:20px;}
+.systems-grid .bd-v172-dist img {border-radius:inherit;}
+@media(max-width:420px){.systems-grid .system-card:not(.bd-destaque) .bd-system-brand.bd-v172-dry {width:116px;height:116px;}.systems-grid .system-card:not(.bd-destaque) .bd-system-brand.bd-v172-dist {width:84px;height:84px;}}
+
+/* BACURI-SCROLLBAR-V1 */
+@media screen {
+ html { overflow-y: scroll; }
+ @supports (scrollbar-gutter: stable) { html { overflow-y: auto; scrollbar-gutter: stable; } }
+}
