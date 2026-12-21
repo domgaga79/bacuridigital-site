@@ -31,3 +31,36 @@ Importação inicial do código institucional. Recursos visuais adicionais, cred
 ## Validação automatizada
 
 O workflow [PHP lint](.github/workflows/php-lint.yml) verifica a sintaxe dos arquivos PHP versionados com PHP 8.4. Não executa o sistema, não acessa bancos e não faz deploy. A validação funcional e a compatibilidade com o ambiente de hospedagem são etapas separadas.
+
+## Catálogo V22 — Dezembro de 2026
+
+Atualização do portfólio institucional da Bacuri Digital.
+
+### Recursos
+
+- Catálogo com 26 capturas de sistemas.
+- Identidade visual e marcas atualizadas.
+- Links para páginas comerciais e demonstrações.
+- Inclusão do Solar Express e Depósito Express.
+- Melhorias de responsividade e estabilidade da rolagem.
+- Recursos visuais organizados em assets/img/sistemas/.
+
+### Demonstrações
+
+Os ambientes demonstrativos destinam-se à apresentação
+das funcionalidades dos sistemas.
+
+Este repositório contém o site institucional, não os
+bancos de dados ou ambientes privados dos clientes.
+
+### Execução local
+
+    php -S localhost:8080
+
+Acesse http://localhost:8080.
+
+### Validação
+
+A atualização passou pela validação de sintaxe PHP,
+verificação do diff e triagem automatizada de credenciais.
+A revisão visual e funcional permanece uma etapa separada.
