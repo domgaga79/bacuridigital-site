@@ -26,6 +26,8 @@ Importação inicial do código institucional. Recursos visuais adicionais, cred
 
 ## Portfólio
 
+[Explore os 11 projetos com acesso verificado](https://github.com/domgaga79/bacuri-sistemas#explore-os-projetos). O guia separa as demonstrações sem cadastro, as páginas públicas e os sistemas que exigem login.
+
 [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
 
 ## Validação automatizada
