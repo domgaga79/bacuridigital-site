@@ -42,7 +42,7 @@
 }
 </style>
     <link rel="canonical" href="https://bacuridigital.com/">
-    <link rel="stylesheet" href="assets/css/bacuri-imagens-v1.css">
+    <link rel="stylesheet" href="assets/css/bacuri-imagens-v1-2.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
