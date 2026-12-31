@@ -41,6 +41,7 @@
 }
 </style>
     <link rel="canonical" href="https://bacuridigital.com/projetos.php">
+    <link rel="stylesheet" href="assets/css/bacuri-imagens-v1.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -300,5 +301,6 @@ loading="lazy" decoding="async" width="1348" height="768"></a>
     </div>
 </footer>
 <script src="assets/js/site.js?v=20261221v4" defer></script>
+<script src="assets/js/bacuri-imagens-v1.js" defer></script>
 </body>
 </html>
