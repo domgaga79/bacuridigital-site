@@ -160,7 +160,111 @@ loading="lazy" decoding="async" width="1348" height="768"></a>
         </div>
     </div>
 </section>
-<section class="section section-soft" id="portfolio"><div class="container"><div class="section-head"><span class="eyebrow">Portfólio</span><h2>Projetos personalizados</h2><p>Projetos publicados, não são ambientes de teste.</p></div><div class="projects-grid"><article class="project-card"><h3>Sabor da Casa</h3><a href="https://sabordacasa.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Efêmero</h3><a href="https://efemero.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Brabo Açaí</h3><a href="https://braboacai.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>O Pão Caseiro</h3><a href="https://opaocaseiro.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Saldanha</h3><a href="https://saldanha.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Escondidinho Amargosa</h3><a href="https://escondidinhoamargosa.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Barbearia do Juju</h3><a href="https://barbeariadojuju.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Barbearia do Pinguim</h3><a href="https://barbeariadopinguim.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Bellas Dental</h3><a href="https://bellasdental.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Odonto Vitta</h3><a href="https://odontovitta.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Bacuri Kids</h3><a href="https://infantil.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Miss Florida</h3><a href="https://missflorida.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Clara Trancista</h3><a href="https://claratrancista.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>PexTour</h3><a href="https://pextour.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Zagaia</h3><a href="https://zagaia.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article><article class="project-card"><h3>Seu Novo Endereço no Pontal</h3><a href="https://seunovoendereconopontal.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></article></div></div></section>
+<section class="section section-soft" id="portfolio">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Portfólio</span><h2>Projetos personalizados</h2><p>Conheça as interfaces de projetos publicados e soluções desenvolvidas para diferentes negócios.</p></div>
+    <div class="systems-grid bd-projetos-v1">
+      <article class="system-card" data-cat="Alimentação">
+        <div class="system-top"><span class="tag">Alimentação</span></div>
+        <h3>Sabor da Casa</h3><p>Cardápio digital da pizzaria Sabor da Casa, com montagem de pizzas por tamanho e sabores, consulta de bebidas e seleção de itens para o carrinho.</p>
+        <ul class="feature-list"><li>Pizzas personalizadas</li><li>Bebidas</li><li>Carrinho</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/sabordacasa.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Sabor da Casa"><img src="assets/img/projetos-v1/sabordacasa.webp" alt="Interface real do projeto de Sabor da Casa" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://sabordacasa.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Alimentação">
+        <div class="system-top"><span class="tag">Alimentação</span></div>
+        <h3>Efêmero</h3><p>Cardápio digital do Efêmero Craft Beer, com categorias de pratos, porções e bebidas, fotos, descrições e seleção de produtos para o carrinho.</p>
+        <ul class="feature-list"><li>Cardápio</li><li>Categorias</li><li>Carrinho</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/efemero.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Efêmero"><img src="assets/img/projetos-v1/efemero.webp" alt="Interface real do projeto de Efêmero" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://efemero.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Alimentação">
+        <div class="system-top"><span class="tag">Alimentação</span></div>
+        <h3>Brabo Açaí</h3><p>Vitrine digital de açaís, hambúrgueres, porções e bebidas, com preços, descrições e seleção de produtos.</p>
+        <ul class="feature-list"><li>Açaí</li><li>Hambúrgueres</li><li>Carrinho</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/braboacai.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Brabo Açaí"><img src="assets/img/projetos-v1/braboacai.webp" alt="Interface real do projeto de Brabo Açaí" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://braboacai.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Alimentação">
+        <div class="system-top"><span class="tag">Alimentação</span></div>
+        <h3>O Pão Caseiro</h3><p>Área de acesso ao sistema identificado com a marca O Pão Caseiro. A interface pública apresenta autenticação por usuário ou e-mail e senha.</p>
+        <ul class="feature-list"><li>Acesso restrito</li><li>Identidade visual</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/opaocaseiro.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de O Pão Caseiro"><img src="assets/img/projetos-v1/opaocaseiro.webp" alt="Tela de acesso público de O Pão Caseiro" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Tela de acesso público · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://opaocaseiro.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Alimentação">
+        <div class="system-top"><span class="tag">Alimentação</span></div>
+        <h3>Escondidinho Amargosa</h3><p>Cardápio online de Escondidinho &amp; Cia, com opções de tamanhos, pratos do dia, marmitas fitness, bebidas e carrinho.</p>
+        <ul class="feature-list"><li>Tamanhos</li><li>Marmitas</li><li>Carrinho</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/escondidinhoamargosa.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Escondidinho Amargosa"><img src="assets/img/projetos-v1/escondidinhoamargosa.webp" alt="Interface real do projeto de Escondidinho Amargosa" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://escondidinhoamargosa.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Beleza">
+        <div class="system-top"><span class="tag">Beleza</span></div>
+        <h3>Barbearia do Juju</h3><p>Site de agendamento com apresentação de serviços, escolha de horários e área restrita para o barbeiro.</p>
+        <ul class="feature-list"><li>Serviços</li><li>Agendamento</li><li>Área restrita</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/barbeariadojuju.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Barbearia do Juju"><img src="assets/img/projetos-v1/barbeariadojuju.webp" alt="Interface real do projeto de Barbearia do Juju" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://barbeariadojuju.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Beleza">
+        <div class="system-top"><span class="tag">Beleza</span></div>
+        <h3>Barbearia do Pinguim</h3><p>Interface de agendamento de cortes, barba e combos, com seleção de horário e área de agenda de clientes protegida.</p>
+        <ul class="feature-list"><li>Corte e barba</li><li>Horários</li><li>Agenda</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/barbeariadopinguim.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Barbearia do Pinguim"><img src="assets/img/projetos-v1/barbeariadopinguim.webp" alt="Interface real do projeto de Barbearia do Pinguim" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://barbeariadopinguim.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Saúde">
+        <div class="system-top"><span class="tag">Saúde</span></div>
+        <h3>Bellas Dental</h3><p>Site institucional odontológico com apresentação da clínica, especialidades, equipe, horários e canais de contato.</p>
+        <ul class="feature-list"><li>Especialidades</li><li>Equipe</li><li>Contato</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/bellasdental.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Bellas Dental"><img src="assets/img/projetos-v1/bellasdental.webp" alt="Interface real do projeto de Bellas Dental" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://bellasdental.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Saúde">
+        <div class="system-top"><span class="tag">Saúde</span></div>
+        <h3>Odonto Vitta</h3><p>Página institucional da clínica com informações sobre tratamentos, localização, avaliações e solicitação de avaliação pelo WhatsApp.</p>
+        <ul class="feature-list"><li>Tratamentos</li><li>Localização</li><li>Agendamento</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/odontovitta.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Odonto Vitta"><img src="assets/img/projetos-v1/odontovitta.webp" alt="Interface real do projeto de Odonto Vitta" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://odontovitta.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="E-commerce">
+        <div class="system-top"><span class="tag">E-commerce</span></div>
+        <h3>Bacuri Kids</h3><p>Loja virtual de moda infantil, com categorias Baby, Menino e Menina, produtos em destaque, carrinho e área de conta.</p>
+        <ul class="feature-list"><li>Catálogo</li><li>Categorias</li><li>Carrinho</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/infantil.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Bacuri Kids"><img src="assets/img/projetos-v1/infantil.webp" alt="Interface real do projeto de Bacuri Kids" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://infantil.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="E-commerce">
+        <div class="system-top"><span class="tag">E-commerce</span></div>
+        <h3>Miss Florida</h3><p>Loja virtual de produtos profissionais para cuidados capilares, com catálogo, busca de produtos, sacola e navegação em português e inglês.</p>
+        <ul class="feature-list"><li>Cosméticos</li><li>Busca</li><li>Sacola</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/missflorida.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Miss Florida"><img src="assets/img/projetos-v1/missflorida.webp" alt="Interface real do projeto de Miss Florida" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://missflorida.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Beleza">
+        <div class="system-top"><span class="tag">Beleza</span></div>
+        <h3>Clara Trancista</h3><p>Página de apresentação dos estilos de tranças, com referências visuais, explicação das técnicas e contato para agendamento.</p>
+        <ul class="feature-list"><li>Estilos de tranças</li><li>Galeria</li><li>Agendamento</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/claratrancista.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Clara Trancista"><img src="assets/img/projetos-v1/claratrancista.webp" alt="Interface real do projeto de Clara Trancista" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://claratrancista.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Turismo">
+        <div class="system-top"><span class="tag">Turismo</span></div>
+        <h3>PexTour</h3><p>Página de divulgação de passeios na Bahia, com roteiros, galeria e formulário de solicitação de reserva pelo WhatsApp.</p>
+        <ul class="feature-list"><li>Roteiros</li><li>Galeria</li><li>Reservas</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/pextour.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de PexTour"><img src="assets/img/projetos-v1/pextour.webp" alt="Interface real do projeto de PexTour" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://pextour.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Imóveis">
+        <div class="system-top"><span class="tag">Imóveis</span></div>
+        <h3>Seu Novo Endereço no Pontal</h3><p>Landing page de locação residencial no Pontal, em Ilhéus, com fotos reais do apartamento, detalhes dos ambientes, localização e contato.</p>
+        <ul class="feature-list"><li>Galeria de fotos</li><li>Imóvel</li><li>Contato</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/seunovoendereconopontal.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Seu Novo Endereço no Pontal"><img src="assets/img/projetos-v1/seunovoendereconopontal.webp" alt="Interface real do projeto de Seu Novo Endereço no Pontal" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://seunovoendereconopontal.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
 <section class="cta"><div class="container cta-panel"><div><h2>Quer transformar seu segmento em uma solução digital?</h2><p>A Bacuri Digital estrutura telas, banco de dados, fluxo de operação, identidade visual e evolução do sistema.</p></div><div class="cta-actions"><a class="btn btn-primary btn-shine" href="contato.php">Começar projeto</a><a class="btn btn-secondary" href="https://wa.me/5571993143374?text=Ol%C3%A1%2C%20Bacuri%20Digital%21%20Quero%20desenvolver%20um%20sistema%20ou%20site." target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a></div></div></section>
 
 </main>
