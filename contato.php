@@ -28,7 +28,7 @@
     <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
     <link rel="stylesheet" href="assets/css/site.css?v=20260526c">
     <!-- BACURI-VOLTAR-TOPO-V1 -->
-    <link rel="stylesheet" href="assets/css/bacuri-voltar-topo-v1.css">
+    <link rel="stylesheet" href="assets/css/bacuri-voltar-topo-v2.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
