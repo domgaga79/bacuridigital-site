@@ -43,7 +43,7 @@
     <link rel="canonical" href="https://bacuridigital.com/projetos.php">
     <link rel="stylesheet" href="assets/css/bacuri-imagens-v1-2.css">
     <!-- BACURI-VOLTAR-TOPO-V1 -->
-    <link rel="stylesheet" href="assets/css/bacuri-voltar-topo-v1.css">
+    <link rel="stylesheet" href="assets/css/bacuri-voltar-topo-v2.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
