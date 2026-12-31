@@ -356,6 +356,6 @@ loading="lazy" decoding="async" width="1348" height="768"></a>
     </div>
 </footer>
 <script src="assets/js/site.js?v=20261221v4" defer></script>
-<script src="assets/js/bacuri-imagens-v1.js" defer></script>
+<script src="assets/js/bacuri-imagens-v1-1.js" defer></script>
 </body>
 </html>
