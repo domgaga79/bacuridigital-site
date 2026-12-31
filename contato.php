@@ -82,7 +82,6 @@
             </div>
             <div class="contact-list">
                 <div class="contact-line"><span>🧭</span><div><b>Responsável técnico</b><span>Iuri Garcia</span><span>Telefone: +55 71 99314-3374</span><span>Bacuri Digital</span></div></div>
-                <div class="contact-line"><span>📍</span><div><b>Base</b><span>Amargosa - BA</span></div></div>
             </div>
         </div>
     </div>
@@ -161,7 +160,6 @@
                 <span>Responsável técnico: Iuri Garcia</span>
                 <span>Telefone técnico: +55 71 99314-3374</span>
                 <span>Bacuri Digital</span>
-                <span>Amargosa - BA</span>
             </div>
         </div>
     </div>
