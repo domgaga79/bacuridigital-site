@@ -43,6 +43,8 @@
 </style>
     <link rel="canonical" href="https://bacuridigital.com/">
     <link rel="stylesheet" href="assets/css/bacuri-imagens-v1-2.css">
+    <!-- BACURI-VOLTAR-TOPO-V1 -->
+    <link rel="stylesheet" href="assets/css/bacuri-voltar-topo-v1.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -443,5 +445,10 @@ loading="lazy" decoding="async" width="1348" height="768"></a>
 </footer>
 <script src="assets/js/site.js?v=20261221v4" defer></script>
 <script src="assets/js/bacuri-imagens-v1-1.js" defer></script>
+<!-- BACURI-VOLTAR-TOPO-V1 -->
+<button type="button" id="bd-back-to-top" class="bd-back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo" hidden>
+    <span class="bd-back-to-top-icon" aria-hidden="true">↑</span>
+</button>
+<script src="assets/js/bacuri-voltar-topo-v1.js" defer></script>
 </body>
 </html>
