@@ -27,6 +27,8 @@
     <link rel="icon" href="assets/img/bacuri-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
     <link rel="stylesheet" href="assets/css/site.css?v=20260526c">
+    <!-- BACURI-VOLTAR-TOPO-V1 -->
+    <link rel="stylesheet" href="assets/css/bacuri-voltar-topo-v1.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -169,5 +171,10 @@
     </div>
 </footer>
 <script src="assets/js/site.js?v=20260526b" defer></script>
+<!-- BACURI-VOLTAR-TOPO-V1 -->
+<button type="button" id="bd-back-to-top" class="bd-back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo" hidden>
+    <span class="bd-back-to-top-icon" aria-hidden="true">↑</span>
+</button>
+<script src="assets/js/bacuri-voltar-topo-v1.js" defer></script>
 </body>
 </html>
