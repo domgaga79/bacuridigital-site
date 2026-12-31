@@ -148,7 +148,7 @@
         </div>
         <div class="systems-grid featured-grid">
 
-                <article class="system-card featured bd-destaque bd-condominaria-destaque" data-cat="Imóveis"><div class="system-top"><span class="bd-system-brand"><img src="assets/img/sistemas/condominaria.webp" alt="Condominaria Express" loading="lazy" decoding="async" width="800" height="627"></span><span class="tag">Imóveis</span></div><h3>Condominaria Express</h3><p>Centralize a administração condominial em uma plataforma integrada para síndicos, administradoras, moradores e equipes de portaria. Organize a comunicação e a rotina operacional do condomínio.</p>
+                <article class="system-card featured bd-destaque bd-condominaria-destaque" data-cat="Imóveis"><div class="system-top"><span class="bd-system-brand"><img src="assets/img/sistemas/condominaria.webp?v=20261231-marca" alt="Condominaria Express" loading="lazy" decoding="async" width="220" height="220"></span><span class="tag">Imóveis</span></div><h3>Condominaria Express</h3><p>Centralize a administração condominial em uma plataforma integrada para síndicos, administradoras, moradores e equipes de portaria. Organize a comunicação e a rotina operacional do condomínio.</p>
 <?php if (is_file(__DIR__ . "/assets/img/sistemas/condominaria-dashboard.webp")): ?><figure class="bd-featured-screen">
 <a href="assets/img/sistemas/condominaria-dashboard.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Condominaria Express"><img src="assets/img/sistemas/condominaria-dashboard.webp"
 alt="Painel administrativo real da Condominaria Express"
