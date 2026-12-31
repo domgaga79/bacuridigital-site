@@ -371,13 +371,6 @@ loading="lazy" decoding="async" width="1348" height="768"></a>
         <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-mandadodeseguranca-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Mandado de Segurança"><img src="assets/img/projetos-v1/site-mandadodeseguranca-20261231.jpg" alt="Interface real do projeto de Mandado de Segurança" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
         <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://mandadodeseguranca.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
       </article>
-      <article class="system-card" data-cat="Construção civil">
-        <div class="system-top"><span class="tag">Construção civil</span></div>
-        <h3>Cotação e Construção — domínio próprio</h3><p>Portal de consulta e comparação de custos da construção civil a partir de referências públicas do SINAPI, com informações por estado, materiais e fontes.</p>
-        <ul class="feature-list"><li>SINAPI</li><li>Comparador</li><li>Fontes públicas</li></ul>
-        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-cotacaoconstrucaocivil-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Cotação e Construção — domínio próprio"><img src="assets/img/projetos-v1/site-cotacaoconstrucaocivil-20261231.jpg" alt="Interface real do projeto de Cotação e Construção — domínio próprio" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
-        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://cotacaoconstrucaocivil.online/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
-      </article>
       <article class="system-card" data-cat="E-commerce">
         <div class="system-top"><span class="tag">E-commerce</span></div>
         <h3>Paulista — Argila Preta</h3><p>Vitrine de argila preta em pó para uso cosmético, com opções de embalagem, favoritos, informações de uso e consulta via WhatsApp.</p>

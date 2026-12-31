@@ -32,7 +32,7 @@ Importação inicial do código institucional. Recursos visuais adicionais, cred
 
 ### Sites e landing pages
 
-13 projetos adicionados ao portfólio, com links públicos e capturas das interfaces reais. As duas versões de Cotação e Construção são publicações distintas. Catálogos e valores demonstrativos não representam ofertas comerciais verificadas.
+12 projetos adicionados ao portfólio, com links públicos e capturas das interfaces reais. Catálogos e valores demonstrativos não representam ofertas comerciais verificadas.
 
 | Projeto | Segmento | Captura |
 |---|---|---|
@@ -45,7 +45,6 @@ Importação inicial do código institucional. Recursos visuais adicionais, cred
 | [Viva no Paraguay](https://vivanoparaguay.com.br/site) | Imóveis | [Interface](assets/img/projetos-v1/site-vivanoparaguay-20261231.jpg) |
 | [Living in Paraguay](https://livinginparaguay.online/) | Imóveis | [Interface](assets/img/projetos-v1/site-livinginparaguay-20261231.jpg) |
 | [Mandado de Segurança](https://mandadodeseguranca.com/) | Jurídico | [Interface](assets/img/projetos-v1/site-mandadodeseguranca-20261231.jpg) |
-| [Cotação e Construção — domínio próprio](https://cotacaoconstrucaocivil.online/) | Construção civil | [Interface](assets/img/projetos-v1/site-cotacaoconstrucaocivil-20261231.jpg) |
 | [Paulista — Argila Preta](https://argilapreta.bacuridigital.com/) | E-commerce | [Interface](assets/img/projetos-v1/site-argilapreta-20261231.jpg) |
 | [Cotação e Construção — Bacuri](https://cotacaoeconstrucao.bacuridigital.com/) | Construção civil | [Interface](assets/img/projetos-v1/site-cotacaoeconstrucao-20261231.jpg) |
 | [Prosoftware](https://prosoftware.bacuridigital.com/) | Tecnologia | [Interface](assets/img/projetos-v1/site-prosoftware-20261231.jpg) |
