@@ -1,0 +1,57 @@
+/* Bacuri Digital — acesso rápido ao topo */
+.bd-back-to-top {
+  position: fixed;
+  right: calc(24px + env(safe-area-inset-right, 0px));
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 1px solid #78f7b7;
+  border-radius: 50%;
+  background: #37e590;
+  color: #04140d;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, .35);
+  cursor: pointer;
+  transition: background-color .18s ease, transform .18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.bd-back-to-top[hidden] {
+  display: none !important;
+}
+.bd-back-to-top .bd-back-to-top-icon {
+  font: 700 30px/1 system-ui, sans-serif;
+  transform: translateY(-1px);
+}
+.bd-back-to-top:focus-visible {
+  outline: 3px solid #f7df6d;
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  .bd-back-to-top:hover {
+    transform: translateY(-3px);
+    background: #78f7b7;
+    color: #04140d;
+  }
+}
+@media (max-width: 640px) {
+  .bd-back-to-top {
+    width: 46px;
+    height: 46px;
+    right: calc(16px + env(safe-area-inset-right, 0px));
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  }
+  .bd-back-to-top .bd-back-to-top-icon {
+    font-size: 27px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bd-back-to-top {
+    transition: none;
+  }
+  .bd-back-to-top:hover {
+    transform: none;
+  }
+}
