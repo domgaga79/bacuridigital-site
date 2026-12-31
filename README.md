@@ -30,6 +30,26 @@ Importação inicial do código institucional. Recursos visuais adicionais, cred
 
 [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
 
+### Sites e landing pages
+
+13 projetos adicionados ao portfólio, com links públicos e capturas das interfaces reais. As duas versões de Cotação e Construção são publicações distintas. Catálogos e valores demonstrativos não representam ofertas comerciais verificadas.
+
+| Projeto | Segmento | Captura |
+|---|---|---|
+| [Compre Bem no Paraguai](https://comprebemnoparaguai.shop/) | E-commerce | [Interface](assets/img/projetos-v1/site-comprebemnoparaguai-20261231.jpg) |
+| [Terapia Life](https://terapialife.com.br/) | Saúde | [Interface](assets/img/projetos-v1/site-terapialife-20261231.jpg) |
+| [DueValue](https://duevalue.com/) | Serviços financeiros | [Interface](assets/img/projetos-v1/site-duevalue-20261231.jpg) |
+| [MegaMax Celulares](https://megamaxcelulares.shop/) | E-commerce | [Interface](assets/img/projetos-v1/site-megamaxcelulares-20261231.jpg) |
+| [Morar na Itália](https://morarnaitalia.site/) | Imóveis | [Interface](assets/img/projetos-v1/site-morarnaitalia-20261231.jpg) |
+| [Vacation in Brazil](https://vacationinbrazil.cloud/) | Turismo | [Interface](assets/img/projetos-v1/site-vacationinbrazil-20261231.jpg) |
+| [Viva no Paraguay](https://vivanoparaguay.com.br/site) | Imóveis | [Interface](assets/img/projetos-v1/site-vivanoparaguay-20261231.jpg) |
+| [Living in Paraguay](https://livinginparaguay.online/) | Imóveis | [Interface](assets/img/projetos-v1/site-livinginparaguay-20261231.jpg) |
+| [Mandado de Segurança](https://mandadodeseguranca.com/) | Jurídico | [Interface](assets/img/projetos-v1/site-mandadodeseguranca-20261231.jpg) |
+| [Cotação e Construção — domínio próprio](https://cotacaoconstrucaocivil.online/) | Construção civil | [Interface](assets/img/projetos-v1/site-cotacaoconstrucaocivil-20261231.jpg) |
+| [Paulista — Argila Preta](https://argilapreta.bacuridigital.com/) | E-commerce | [Interface](assets/img/projetos-v1/site-argilapreta-20261231.jpg) |
+| [Cotação e Construção — Bacuri](https://cotacaoeconstrucao.bacuridigital.com/) | Construção civil | [Interface](assets/img/projetos-v1/site-cotacaoeconstrucao-20261231.jpg) |
+| [Prosoftware](https://prosoftware.bacuridigital.com/) | Tecnologia | [Interface](assets/img/projetos-v1/site-prosoftware-20261231.jpg) |
+
 ## Validação automatizada
 
 O workflow [PHP lint](.github/workflows/php-lint.yml) verifica a sintaxe dos arquivos PHP versionados com PHP 8.4. Não executa o sistema, não acessa bancos e não faz deploy. A validação funcional e a compatibilidade com o ambiente de hospedagem são etapas separadas.
