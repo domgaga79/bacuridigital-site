@@ -307,6 +307,99 @@ loading="lazy" decoding="async" width="1348" height="768"></a>
         <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/seunovoendereconopontal.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Seu Novo Endereço no Pontal"><img src="assets/img/projetos-v1/seunovoendereconopontal.webp" alt="Interface real do projeto de Seu Novo Endereço no Pontal" loading="lazy" decoding="async" width="1440" height="900" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
         <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://seunovoendereconopontal.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
       </article>
+      <!-- BACURI-PORTFOLIO-SITES-20261231-BEGIN -->
+      <article class="system-card" data-cat="E-commerce">
+        <div class="system-top"><span class="tag">E-commerce</span></div>
+        <h3>Compre Bem no Paraguai</h3><p>Vitrine demonstrativa de produtos e lojas no Paraguai, com busca, categorias, favoritos, carrinho e preços ilustrativos.</p>
+        <ul class="feature-list"><li>Catálogo demonstrativo</li><li>Busca</li><li>Favoritos</li><li>Carrinho</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-comprebemnoparaguai-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Compre Bem no Paraguai"><img src="assets/img/projetos-v1/site-comprebemnoparaguai-20261231.jpg" alt="Interface real do projeto de Compre Bem no Paraguai" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://comprebemnoparaguai.shop/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Saúde">
+        <div class="system-top"><span class="tag">Saúde</span></div>
+        <h3>Terapia Life</h3><p>Site institucional de psicologia infantil, com informações sobre modalidades de atendimento, perguntas frequentes e contato.</p>
+        <ul class="feature-list"><li>Atendimentos</li><li>Dúvidas</li><li>WhatsApp</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-terapialife-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Terapia Life"><img src="assets/img/projetos-v1/site-terapialife-20261231.jpg" alt="Interface real do projeto de Terapia Life" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://terapialife.com.br/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Serviços financeiros">
+        <div class="system-top"><span class="tag">Serviços financeiros</span></div>
+        <h3>DueValue</h3><p>Landing page de parcerias por indicação de consórcio contemplado, com simulação ilustrativa de comissão, perguntas frequentes e contato.</p>
+        <ul class="feature-list"><li>Parcerias</li><li>Simulador</li><li>FAQ</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-duevalue-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de DueValue"><img src="assets/img/projetos-v1/site-duevalue-20261231.jpg" alt="Interface real do projeto de DueValue" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://duevalue.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="E-commerce">
+        <div class="system-top"><span class="tag">E-commerce</span></div>
+        <h3>MegaMax Celulares</h3><p>Vitrine demonstrativa de smartphones, com produtos e preços ilustrativos, filtros, comparação, favoritos e carrinho.</p>
+        <ul class="feature-list"><li>Catálogo demonstrativo</li><li>Comparação</li><li>Filtros</li><li>Carrinho</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-megamaxcelulares-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de MegaMax Celulares"><img src="assets/img/projetos-v1/site-megamaxcelulares-20261231.jpg" alt="Interface real do projeto de MegaMax Celulares" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://megamaxcelulares.shop/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Imóveis">
+        <div class="system-top"><span class="tag">Imóveis</span></div>
+        <h3>Morar na Itália</h3><p>Portal demonstrativo de imóveis na Itália, com busca, filtros por região e tipo, detalhes e valores ilustrativos.</p>
+        <ul class="feature-list"><li>Imóveis</li><li>Filtros</li><li>Busca</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-morarnaitalia-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Morar na Itália"><img src="assets/img/projetos-v1/site-morarnaitalia-20261231.jpg" alt="Interface real do projeto de Morar na Itália" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://morarnaitalia.site/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Turismo">
+        <div class="system-top"><span class="tag">Turismo</span></div>
+        <h3>Vacation in Brazil</h3><p>Portal demonstrativo de hospedagens no Brasil, com filtros, favoritos, preços ilustrativos e interface em português e inglês.</p>
+        <ul class="feature-list"><li>Hospedagem</li><li>Filtros</li><li>PT/EN</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-vacationinbrazil-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Vacation in Brazil"><img src="assets/img/projetos-v1/site-vacationinbrazil-20261231.jpg" alt="Interface real do projeto de Vacation in Brazil" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://vacationinbrazil.cloud/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Imóveis">
+        <div class="system-top"><span class="tag">Imóveis</span></div>
+        <h3>Viva no Paraguay</h3><p>Portal imobiliário de alto padrão no Paraguai, com busca, filtros por região e tipo e consulta de anúncios.</p>
+        <ul class="feature-list"><li>Imóveis</li><li>Busca</li><li>Filtros</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-vivanoparaguay-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Viva no Paraguay"><img src="assets/img/projetos-v1/site-vivanoparaguay-20261231.jpg" alt="Interface real do projeto de Viva no Paraguay" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://vivanoparaguay.com.br/site" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Imóveis">
+        <div class="system-top"><span class="tag">Imóveis</span></div>
+        <h3>Living in Paraguay</h3><p>Portal imobiliário em inglês para consulta de casas e apartamentos no Paraguai, com filtros, detalhes e contato.</p>
+        <ul class="feature-list"><li>Interface em inglês</li><li>Filtros</li><li>WhatsApp</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-livinginparaguay-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Living in Paraguay"><img src="assets/img/projetos-v1/site-livinginparaguay-20261231.jpg" alt="Interface real do projeto de Living in Paraguay" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://livinginparaguay.online/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Jurídico">
+        <div class="system-top"><span class="tag">Jurídico</span></div>
+        <h3>Mandado de Segurança</h3><p>Guia informativo sobre direito tributário e comércio exterior, com temas pesquisáveis, filtros e interface bilíngue.</p>
+        <ul class="feature-list"><li>Busca de temas</li><li>Temas salvos</li><li>PT/EN</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-mandadodeseguranca-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Mandado de Segurança"><img src="assets/img/projetos-v1/site-mandadodeseguranca-20261231.jpg" alt="Interface real do projeto de Mandado de Segurança" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://mandadodeseguranca.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Construção civil">
+        <div class="system-top"><span class="tag">Construção civil</span></div>
+        <h3>Cotação e Construção — domínio próprio</h3><p>Portal de consulta e comparação de custos da construção civil a partir de referências públicas do SINAPI, com informações por estado, materiais e fontes.</p>
+        <ul class="feature-list"><li>SINAPI</li><li>Comparador</li><li>Fontes públicas</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-cotacaoconstrucaocivil-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Cotação e Construção — domínio próprio"><img src="assets/img/projetos-v1/site-cotacaoconstrucaocivil-20261231.jpg" alt="Interface real do projeto de Cotação e Construção — domínio próprio" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://cotacaoconstrucaocivil.online/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="E-commerce">
+        <div class="system-top"><span class="tag">E-commerce</span></div>
+        <h3>Paulista — Argila Preta</h3><p>Vitrine de argila preta em pó para uso cosmético, com opções de embalagem, favoritos, informações de uso e consulta via WhatsApp.</p>
+        <ul class="feature-list"><li>Vitrine</li><li>Embalagens</li><li>WhatsApp</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-argilapreta-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Paulista — Argila Preta"><img src="assets/img/projetos-v1/site-argilapreta-20261231.jpg" alt="Interface real do projeto de Paulista — Argila Preta" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://argilapreta.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Construção civil">
+        <div class="system-top"><span class="tag">Construção civil</span></div>
+        <h3>Cotação e Construção — Bacuri</h3><p>Versão Bacuri do portal de referência de custos da construção civil, com comparação SINAPI por metro quadrado, histórico de comparações e exportação CSV.</p>
+        <ul class="feature-list"><li>SINAPI</li><li>Comparador</li><li>CSV</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-cotacaoeconstrucao-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Cotação e Construção — Bacuri"><img src="assets/img/projetos-v1/site-cotacaoeconstrucao-20261231.jpg" alt="Interface real do projeto de Cotação e Construção — Bacuri" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://cotacaoeconstrucao.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <article class="system-card" data-cat="Tecnologia">
+        <div class="system-top"><span class="tag">Tecnologia</span></div>
+        <h3>Prosoftware</h3><p>Catálogo de soluções de gestão da Bacuri Digital por segmento de negócio, com busca, apresentação dos sistemas e contato comercial.</p>
+        <ul class="feature-list"><li>Catálogo de sistemas</li><li>Busca</li><li>Contato</li></ul>
+        <figure class="bd-v17-screen"><a href="assets/img/projetos-v1/site-prosoftware-20261231.jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Prosoftware"><img src="assets/img/projetos-v1/site-prosoftware-20261231.jpg" alt="Interface real do projeto de Prosoftware" loading="lazy" decoding="async" width="1348" height="926" style="height:auto;aspect-ratio:8/5;object-fit:contain"></a><figcaption>Interface real do projeto · Ampliar tela</figcaption></figure>
+        <div class="bd-card-actions"><a class="card-link bd-action-primary" href="https://prosoftware.bacuridigital.com/" target="_blank" rel="noopener noreferrer">Visitar projeto →</a></div>
+      </article>
+      <!-- BACURI-PORTFOLIO-SITES-20261231-END -->
     </div>
   </div>
 </section>
