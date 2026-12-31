@@ -152,7 +152,6 @@
                 <span>Responsável técnico: Iuri Garcia</span>
                 <span>Telefone técnico: +55 71 99314-3374</span>
                 <span>Bacuri Digital</span>
-                <span>Amargosa - BA</span>
             </div>
         </div>
     </div>
