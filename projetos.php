@@ -44,6 +44,7 @@
     <link rel="stylesheet" href="assets/css/bacuri-imagens-v1-2.css">
     <!-- BACURI-VOLTAR-TOPO-V1 -->
     <link rel="stylesheet" href="assets/css/bacuri-voltar-topo-v2.css">
+    <link rel="stylesheet" href="assets/css/bacuri-condominaria-laranja-v1.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -108,7 +109,7 @@
         <div class="section-head"><span class="eyebrow">Portfólio</span><h2>Sistemas e soluções digitais da Bacuri.</h2><p>Projetos próprios e bases por segmento, com foco em operação simples, visual profissional, experiência mobile-first, relatórios e evolução contínua.</p></div>
         <div class="systems-grid featured-grid">
 
-                <article class="system-card featured bd-destaque" data-cat="Imóveis"><div class="system-top"><span class="bd-system-brand"><img src="assets/img/sistemas/condominaria.webp" alt="Condominaria Express" loading="lazy" decoding="async" width="800" height="627"></span><span class="tag">Imóveis</span></div><h3>Condominaria Express</h3><p>Centralize a administração condominial em uma plataforma integrada para síndicos, administradoras, moradores e equipes de portaria. Organize a comunicação e a rotina operacional do condomínio.</p>
+                <article class="system-card featured bd-destaque bd-condominaria-destaque" data-cat="Imóveis"><div class="system-top"><span class="bd-system-brand"><img src="assets/img/sistemas/condominaria.webp" alt="Condominaria Express" loading="lazy" decoding="async" width="800" height="627"></span><span class="tag">Imóveis</span></div><h3>Condominaria Express</h3><p>Centralize a administração condominial em uma plataforma integrada para síndicos, administradoras, moradores e equipes de portaria. Organize a comunicação e a rotina operacional do condomínio.</p>
 <?php if (is_file(__DIR__ . "/assets/img/sistemas/condominaria-dashboard.webp")): ?><figure class="bd-featured-screen">
 <a href="assets/img/sistemas/condominaria-dashboard.webp" target="_blank" rel="noopener noreferrer" aria-label="Ampliar tela de Condominaria Express"><img src="assets/img/sistemas/condominaria-dashboard.webp"
 alt="Painel administrativo real da Condominaria Express"

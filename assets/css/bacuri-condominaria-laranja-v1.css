@@ -1,0 +1,82 @@
+/* Condominaria Express — tema do cartão institucional, exclusivamente. */
+.systems-grid .system-card.bd-destaque.bd-condominaria-destaque {
+  --condo-orange: #f97316;
+  --condo-orange-deep: #ea580c;
+  --condo-peach: #ffdebf;
+  background:
+    radial-gradient(ellipse at top right, rgba(249, 115, 22, .23) 0%, transparent 58%),
+    linear-gradient(145deg, #402319 0%, #62351f 52%, #45261a 100%);
+  border-color: #dc7940;
+  color: #fff9f3;
+  box-shadow: 0 14px 36px rgba(234, 88, 12, .15);
+}
+
+.systems-grid .bd-destaque.bd-condominaria-destaque::before {
+  background: linear-gradient(90deg, #ffbd75 0%, var(--condo-orange) 55%, var(--condo-orange-deep) 100%);
+  opacity: 1;
+}
+
+.systems-grid .bd-destaque.bd-condominaria-destaque .system-top::before {
+  color: #ffc58e;
+}
+
+.systems-grid .bd-destaque.bd-condominaria-destaque h3 {
+  color: #fff9f3 !important;
+}
+
+.systems-grid .bd-destaque.bd-condominaria-destaque p {
+  color: #ffe8d5 !important;
+}
+
+.systems-grid .bd-destaque.bd-condominaria-destaque .tag,
+.systems-grid .bd-destaque.bd-condominaria-destaque .feature-list li {
+  background: rgba(249, 115, 22, .14);
+  border-color: rgba(255, 181, 123, .36);
+  color: #ffe6cd;
+}
+
+.systems-grid .bd-destaque.bd-condominaria-destaque .bd-featured-screen {
+  background: rgba(31, 14, 8, .22);
+  border-color: rgba(255, 181, 123, .4);
+}
+
+.systems-grid .bd-destaque.bd-condominaria-destaque .bd-featured-screen figcaption {
+  color: #ffe2c8;
+}
+
+.systems-grid .system-card.bd-condominaria-destaque .bd-card-actions .bd-action-primary {
+  background: linear-gradient(135deg, #ff9d52, var(--condo-orange));
+  border-color: #ffac6e;
+  color: #291307 !important;
+  box-shadow: 0 4px 14px rgba(249, 115, 22, .16);
+}
+
+.systems-grid .system-card.bd-condominaria-destaque .bd-card-actions .bd-action-primary:hover {
+  background: linear-gradient(135deg, #ffb071, #fb923c);
+  border-color: #ffd0ac;
+  color: #291307 !important;
+}
+
+.systems-grid .system-card.bd-condominaria-destaque .bd-card-actions .bd-action-secondary {
+  background: rgba(255, 178, 116, .06);
+  border-color: #dd9463;
+  color: #ffe3c9 !important;
+}
+
+.systems-grid .system-card.bd-condominaria-destaque .bd-card-actions .bd-action-secondary:hover {
+  background: rgba(249, 115, 22, .18);
+  border-color: #ffb681;
+  color: #fff5eb !important;
+}
+
+.systems-grid .system-card.bd-condominaria-destaque .bd-card-actions .bd-action-contact {
+  color: #ffcda5 !important;
+}
+
+.systems-grid .system-card.bd-condominaria-destaque .bd-card-actions .bd-action-contact:hover {
+  color: #fff9f3 !important;
+}
+
+.systems-grid .bd-condominaria-destaque a:focus-visible {
+  outline-color: #ffbd75;
+}
