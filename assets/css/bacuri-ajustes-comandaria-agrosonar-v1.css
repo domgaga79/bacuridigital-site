@@ -1,0 +1,17 @@
+/* Ajustes seletivos das proporções: Comandaria Express e AgroSonar. */
+.systems-grid .system-card .bd-v17-screen.bd-comandaria-screen > a {
+  display: block;
+}
+.systems-grid .system-card .bd-v17-screen.bd-comandaria-screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 1160 / 1274;
+  object-fit: contain;
+}
+.systems-grid .system-card:not(.bd-destaque) .system-top .bd-system-brand.bd-agrosonar-brand {
+  width: 100%;
+  max-width: 248px;
+  height: var(--bd-brand-size, 112px);
+}
