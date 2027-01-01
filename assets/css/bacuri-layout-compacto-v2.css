@@ -1,0 +1,177 @@
+/* Bacuri Digital — densidade visual compacta V2, sem ocultar conteúdo. */
+
+/* Ritmo vertical das cinco páginas institucionais. */
+main .hero,
+main .page-hero {
+  padding-top: clamp(16px, 2.2vw, 28px);
+  padding-bottom: clamp(18px, 2.5vw, 32px);
+}
+main .section { padding-block: clamp(20px, 3vw, 36px); }
+main .page-hero + .section { padding-top: 12px; }
+main .stats-section { padding-block: 12px 18px; }
+main .section-head h2,
+main .section-title { margin-top: 10px; }
+main .section-head p,
+main .section-text { margin-top: 12px; line-height: 1.55; }
+main .eyebrow,
+main .section-kicker { padding-block: 6px; }
+main .hero-grid,
+main .page-hero .page-hero-grid { gap: clamp(16px, 2.5vw, 30px); }
+main .hero p,
+main .page-hero p { margin-top: 12px; line-height: 1.5; }
+main .hero-actions,
+main .hero-pills,
+main .page-hero .hero-actions { margin-top: 18px; gap: 9px; }
+main .hero-panel { min-height: 0; padding: clamp(16px, 2vw, 22px); }
+main .panel-head { padding: 14px; }
+main .orbit-list { gap: 9px; margin-top: 12px; }
+main .orbit-list div { gap: 4px; padding: 12px; }
+main .page-hero .page-hero-panel { padding: clamp(18px, 2.4vw, 28px); }
+main .page-hero-side { gap: 9px; }
+
+main .systems-grid,
+main .services-grid,
+main .service-grid,
+main .featured-grid,
+main .projects-grid,
+main .portfolio-grid,
+main .contact-grid,
+main .cards-grid,
+main .process-grid,
+main .advantages-grid { margin-top: 16px; gap: 12px; }
+main .stats-grid { gap: 12px; }
+main .stat-card,
+main .service-card,
+main .project-card,
+main .content-card,
+main .contact-card,
+main .process-card,
+main .advantage-card { padding: clamp(16px, 1.6vw, 20px); }
+main .system-card h3,
+main .service-card h3,
+main .project-card h3,
+main .content-card h3,
+main .contact-card h3,
+main .process-card h3,
+main .advantage-card h3 { margin-top: 8px; }
+main .system-card p,
+main .service-card p,
+main .project-card p,
+main .content-card p,
+main .contact-card p,
+main .process-card p,
+main .advantage-card p { margin-top: 7px; line-height: 1.5; }
+main .feature-list,
+main .card-list { margin-top: 10px; gap: 6px; }
+main .feature-list li,
+main .card-list li { padding-block: 4px; }
+main .system-card .mini-note { margin-top: 8px; }
+
+/* Os cartões não acompanham artificialmente a altura do vizinho maior. */
+main .systems-grid { align-items: start; gap: 12px; }
+main .systems-grid .system-card {
+  align-self: start;
+  min-height: 0;
+  height: auto;
+  padding: clamp(13px, 1.2vw, 16px);
+}
+main .systems-grid .system-card.bd-destaque {
+  padding: clamp(16px, 1.45vw, 20px);
+}
+main .systems-grid .system-card:not(.bd-destaque) .system-top,
+main .systems-grid .system-card.bd-destaque .system-top { min-height: 0; gap: 4px; margin-bottom: 0; }
+main .systems-grid .bd-destaque .system-top::before { margin-bottom: 2px; font-size: 11px; line-height: 1.25; }
+main .systems-grid .system-card:not(.bd-destaque) .system-top .bd-system-brand,
+main .systems-grid .system-card.bd-destaque .system-top .bd-system-brand {
+  --bd-brand-size: 80px;
+}
+main .systems-grid .system-card:not(.bd-destaque) .system-top .bd-system-brand.bd-agrosonar-brand {
+  max-width: 248px;
+  --bd-brand-size: 88px;
+}
+main .systems-grid .system-card h3 { margin-top: 6px; }
+main .systems-grid .system-card.bd-destaque h3 { font-size: clamp(23px, 2.5vw, 30px); line-height: 1.18; }
+main .systems-grid .system-card p { margin-top: 6px; font-size: .94rem; line-height: 1.42; }
+main .systems-grid .feature-list,
+main .systems-grid .bd-v14-features { margin: 6px 0 2px; gap: 4px; }
+main .systems-grid .feature-list li,
+main .systems-grid .bd-v14-features span { padding: 3px 6px; font-size: .72rem; line-height: 1.35; }
+
+/* Previews abaixo do texto, sempre proporcionais e ampliáveis. */
+main .systems-grid .bd-v17-screen,
+main .systems-grid .bd-v15-screen,
+main .systems-grid .bd-featured-screen,
+main .systems-grid .bd-condominaria-screen { margin-top: 6px; }
+main .systems-grid .system-card .bd-v17-screen img {
+  height: auto;
+  max-height: clamp(140px, 22vh, 180px);
+  object-fit: contain;
+}
+main .systems-grid .system-card .bd-featured-screen img,
+main .systems-grid .system-card .bd-condominaria-screen img {
+  max-height: clamp(160px, 24vh, 205px);
+  object-fit: contain;
+}
+main .systems-grid .system-card .bd-v17-screen.bd-comandaria-screen img {
+  max-height: clamp(210px, 31vh, 260px);
+  object-fit: contain;
+}
+main .systems-grid .bd-v17-screen figcaption { margin-top: 4px; }
+main .systems-grid .bd-featured-screen figcaption { padding: 4px 8px; font-size: .74rem; }
+main .systems-grid .system-card .bd-card-actions {
+  margin-top: 0;
+  padding-top: 7px;
+  gap: 5px;
+}
+main .systems-grid .system-card .bd-card-actions .card-link {
+  min-height: 40px;
+  padding: 6px 9px;
+  font-size: .82rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 900px) {
+  main .systems-grid .system-card:not(.bd-destaque) .bd-card-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  main .systems-grid .system-card .bd-card-actions .card-link:only-child {
+    grid-column: 1 / -1;
+  }
+}
+main .systems-grid .bd-v15-repository { margin-top: 8px; padding-top: 8px; }
+
+/* Fechamento e rodapé: menos áreas vazias, sem alterar os links. */
+main .cta { padding-block: clamp(28px, 3.8vw, 46px); }
+main .cta-panel { gap: 18px; padding: clamp(18px, 2.6vw, 28px); }
+main .cta-panel p { margin-top: 8px; line-height: 1.5; }
+.footer { padding: 30px 0 20px; }
+.footer-grid { gap: 18px; }
+.footer-logo { margin-bottom: 10px; }
+.footer h3 { margin-bottom: 8px; }
+.footer-links { gap: 5px; }
+.footer-bottom { margin-top: 20px; padding-top: 12px; }
+
+@media (max-width: 720px) {
+  main .section { padding-block: 20px; }
+  main .systems-grid,
+  main .services-grid,
+  main .service-grid,
+  main .projects-grid,
+  main .portfolio-grid,
+  main .contact-grid,
+  main .cards-grid,
+  main .process-grid,
+  main .advantages-grid { margin-top: 16px; gap: 12px; }
+  main .systems-grid .system-card { padding: 14px; }
+  main .systems-grid .system-card.bd-destaque { padding: 16px; }
+  main .systems-grid .system-card .bd-card-actions .card-link {
+    min-height: 44px;
+  }
+}
+@media (max-width: 420px) {
+  main .systems-grid .system-card:not(.bd-destaque) .system-top .bd-system-brand,
+  main .systems-grid .system-card.bd-destaque .system-top .bd-system-brand {
+    --bd-brand-size: 72px;
+  }
+  main .systems-grid .system-card:not(.bd-destaque) .system-top .bd-system-brand.bd-agrosonar-brand { --bd-brand-size: 80px; }
+}
