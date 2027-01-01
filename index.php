@@ -48,7 +48,7 @@
     <link rel="stylesheet" href="assets/css/bacuri-condominaria-laranja-v1.css">
     <link rel="stylesheet" href="assets/css/bacuri-marcas-uniformes-v1.css">
     <link rel="stylesheet" href="assets/css/bacuri-ajustes-comandaria-agrosonar-v1.css">
-    <link rel="stylesheet" href="assets/css/bacuri-layout-compacto-v1.css">
+    <link rel="stylesheet" href="assets/css/bacuri-layout-compacto-v2.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
